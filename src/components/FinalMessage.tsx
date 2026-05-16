@@ -40,7 +40,7 @@ export function FinalMessage({ onComplete, onRestart }: FinalMessageProps) {
       animate={{ opacity: 1, y: 0 }}
       className="space-y-6"
     >
-      <div className="flex flex-wrap items-center gap-4">
+      <div className="flex flex-col items-start gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
         <Stamp tone="complete">MISSÃO CONCLUÍDA</Stamp>
         <span className="inline-flex items-center gap-2 text-sm text-amber-100">
           <Sparkles className="h-4 w-4" aria-hidden="true" />
@@ -48,7 +48,7 @@ export function FinalMessage({ onComplete, onRestart }: FinalMessageProps) {
         </span>
       </div>
 
-      <div className="space-y-5 rounded-md border border-amber-100/30 bg-white/[0.065] p-5 leading-8 text-violet-50 sm:p-7">
+      <div className="space-y-5 rounded-md border border-amber-100/30 bg-white/[0.065] p-4 text-sm leading-7 text-violet-50 sm:p-7 sm:text-base sm:leading-8">
         {missionConfig.finalMessage.map((paragraph) => (
           <p key={paragraph}>{paragraph}</p>
         ))}
@@ -57,7 +57,7 @@ export function FinalMessage({ onComplete, onRestart }: FinalMessageProps) {
       <button
         type="button"
         onClick={onRestart}
-        className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md border border-violet-200/30 bg-violet-950/55 px-5 text-sm font-bold text-violet-50 transition hover:border-amber-100/60 hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-amber-100/60"
+        className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-md border border-violet-200/30 bg-violet-950/55 px-5 text-sm font-bold text-violet-50 transition hover:border-amber-100/60 hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-amber-100/60 sm:w-auto"
       >
         <RotateCcw className="h-4 w-4" aria-hidden="true" />
         Reiniciar missão

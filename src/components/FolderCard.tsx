@@ -37,7 +37,7 @@ export function FolderCard({
       whileHover={isLocked ? undefined : { y: -3 }}
       whileTap={isLocked ? undefined : { scale: 0.98 }}
       aria-label={`${folder.code}: ${folder.title}. Status: ${statusLabel}`}
-      className={`group w-full rounded-md border p-4 text-left transition ${
+      className={`group min-h-[190px] w-[78vw] max-w-[330px] shrink-0 rounded-md border p-3 text-left transition sm:min-h-[210px] sm:p-4 lg:min-h-0 lg:w-full lg:max-w-none ${
         isActive
           ? "border-amber-200/70 bg-amber-100/10 shadow-lg shadow-violet-950/30"
           : "border-violet-200/15 bg-white/[0.055]"
@@ -59,13 +59,15 @@ export function FolderCard({
         />
       </div>
 
-      <h3 className="text-base font-semibold text-white">{folder.title}</h3>
-      <p className="mt-2 text-sm leading-6 text-violet-100/70">
+      <h3 className="text-[0.95rem] font-semibold leading-6 text-white sm:text-base">
+        {folder.title}
+      </h3>
+      <p className="mt-2 text-xs leading-5 text-violet-100/70 sm:text-sm sm:leading-6">
         {folder.description}
       </p>
 
-      <div className="mt-4 flex items-center justify-between gap-3">
-        <span className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-violet-100/60">
+      <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
+        <span className="inline-flex items-center gap-2 text-[0.68rem] uppercase tracking-[0.14em] text-violet-100/60 sm:text-xs sm:tracking-[0.18em]">
           <FileLock2 className="h-3.5 w-3.5" aria-hidden="true" />
           {statusLabel}
         </span>

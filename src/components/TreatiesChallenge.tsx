@@ -30,18 +30,18 @@ export function TreatiesChallenge({
               onClick={() => onRatify(treaty)}
               disabled={isRatified}
               aria-pressed={isRatified}
-              className={`flex min-h-16 items-center justify-between gap-4 rounded-md border p-4 text-left transition ${
+              className={`flex min-h-16 items-center justify-between gap-3 rounded-md border p-3 text-left transition sm:gap-4 sm:p-4 ${
                 isRatified
                   ? "border-emerald-200/45 bg-emerald-200/10 text-emerald-50"
                   : "border-violet-200/20 bg-white/[0.055] text-violet-50 hover:border-amber-200/50 hover:bg-white/[0.08]"
               }`}
             >
-              <span className="flex items-center gap-3">
+              <span className="flex min-w-0 items-center gap-3">
                 <ScrollText
                   className="h-5 w-5 shrink-0 text-amber-100"
                   aria-hidden="true"
                 />
-                <span className="text-sm font-medium sm:text-base">
+                <span className="min-w-0 text-sm font-medium leading-6 sm:text-base">
                   {treaty}
                 </span>
               </span>
